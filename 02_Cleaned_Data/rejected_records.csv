@@ -1,0 +1,12 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,order_status,source_system,customer_mapping_status,product_mapping_status,order_amount,rejection_reason
+WEB0006,,PROD155,2025-08-22,3,7300,Returned,Website,Missing Customer,Matched,21900,Customer Reference Issue
+WEB0011,CUST0443,PROD188,2025-11-07,-2,3700,Cancelled,Website,Matched,Matched,-7400,Invalid Quantity
+WEB0016,CUST0226,PROD9999,2025-07-06,5,19800,Cancelled,Website,Matched,Invalid Product,99000,Invalid Product Reference
+MOB0002,,PROD134,2025-07-09,2,19400,Delivered,Mobile,Ambiguous,Matched,38800,Customer Reference Issue
+MOB0006,,PROD102,2025-12-03,2,9100,Returned,Mobile,Missing Mobile,Matched,18200,Customer Reference Issue
+MOB0011,CUST0400,PROD152,2025-12-09,3,-500,Delivered,Mobile,Matched,Matched,-1500,Invalid Unit Price
+MOB0016,CUST0233,,2025-01-03,5,18550,Delivered,Mobile,Matched,Invalid Product,92750,Invalid Product Reference
+MOB0167,,PROD139,2025-04-20,2,15150,Returned,Mobile,Ambiguous,Matched,30300,Customer Reference Issue
+MOB0485,,PROD172,2025-04-09,2,19950,Delivered,Mobile,Ambiguous,Matched,39900,Customer Reference Issue
+MOB0831,,PROD151,2025-01-07,1,12500,Delivered,Mobile,Ambiguous,Matched,12500,Customer Reference Issue
+MOB0983,,PROD102,2025-07-31,2,9100,Shipped,Mobile,Ambiguous,Matched,18200,Customer Reference Issue

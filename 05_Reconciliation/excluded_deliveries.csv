@@ -1,0 +1,11 @@
+delivery_id,order_reference,courier_partner,dispatch_date,delivery_date,delivery_status
+DEL0006,WEB0006,Ecom Express,2025-08-23,2025-08-26,Returned
+DEL0011,WEB0011,Blue Dart,,,Cancelled
+DEL0016,WEB0016,Ecom Express,,,Cancelled
+DEL1001,MOB0002,Ecom Express,2025-07-10,2025-07-13,Delivered
+DEL1005,MOB0006,Blue Dart,2025-12-04,2025-12-07,Returned
+DEL1010,MOB0011,Delhivery,2025-12-10,2025-12-13,Delivered
+DEL1015,MOB0016,DTDC,2025-01-04,2025-01-07,Delivered
+DEL1166,MOB0167,Delhivery,2025-04-21,2025-04-24,Returned
+DEL1484,MOB0485,Ecom Express,2025-04-10,2025-04-13,Delivered
+DEL1830,MOB0831,Delhivery,2025-01-08,2025-01-11,Delivered

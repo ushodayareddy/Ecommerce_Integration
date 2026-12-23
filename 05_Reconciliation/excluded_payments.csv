@@ -1,0 +1,12 @@
+payment_id,order_reference,payment_date,payment_method,payment_amount,payment_status
+PAY0006,WEB0006,2025-08-22,Net Banking,21900,Success
+PAY0011,WEB0011,2025-11-07,Net Banking,3700,Failed
+PAY0016,WEB0016,2025-07-06,Net Banking,99000,Failed
+PAY1001,MOB0002,2025-07-09,Debit Card,38800,Success
+PAY1005,MOB0006,2025-12-03,Net Banking,18200,Success
+PAY1010,MOB0011,2025-12-09,Debit Card,55650,Success
+PAY1015,MOB0016,2025-01-03,Net Banking,92750,Success
+PAY1166,MOB0167,2025-04-20,Net Banking,30300,Success
+PAY1484,MOB0485,2025-04-09,Credit Card,39900,Success
+PAY1830,MOB0831,2025-01-07,Credit Card,12500,Success
+PAY1950,UNKNOWN001,2025-06-15,UPI,1500,Success

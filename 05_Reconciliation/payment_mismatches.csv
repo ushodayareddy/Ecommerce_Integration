@@ -1,0 +1,6 @@
+payment_id,order_reference,payment_date,payment_method,payment_amount,payment_status,order_id,order_amount,order_status,difference
+PAY0001,WEB0001,2025-09-12,Credit Card,4500,Success,WEB0001,5000,Delivered,500
+PAY0026,WEB0026,2025-07-15,Net Banking,96900,Success,WEB0026,97000,Returned,100
+PAY0051,WEB0051,2025-09-20,Debit Card,48200,Success,WEB0051,48300,Shipped,100
+PAY0076,WEB0076,2025-11-11,Debit Card,99650,Failed,WEB0076,99750,Cancelled,100
+PAY0101,WEB0101,2025-12-20,Net Banking,30100,Success,WEB0101,30200,Delivered,100
