@@ -168,7 +168,7 @@ of integrated website and mobile application transactions.
 ### Dashboard Files
 
 - [Power BI Dashboard](06_PowerBI/ShopSphere_Dashboard.pbix)
-- [Dashboard Preview](08_Screenshots/68_Final_Dashboard.png)
+- [Dashboard Preview](08_Screenshots/70_Final_Dashboard.png)
 - [Customer City Filter](08_Screenshots/63_Customer_City_Filter.png)
 - [Sales Channel Filter](08_Screenshots/64_Sales_Channel_Filter.png)
 - [Order Status Filter](08_Screenshots/65_Order_Status_Filter.png)
@@ -177,7 +177,7 @@ of integrated website and mobile application transactions.
 
 ### Dashboard Preview
 
-![ShopSphere Dashboard](08_Screenshots/68_Final_Dashboard.png)
+![ShopSphere Dashboard](08_Screenshots/70_Final_Dashboard.png)
 
 ### Architecture Diagram
 
@@ -202,7 +202,18 @@ of integrated website and mobile application transactions.
 The displayed KPI values are consistent with SQL reference
 values at the dashboard's displayed precision.
 
-Final dashboard enhancements and validation are pending.
+### Final Dashboard Enhancements
+
+- Product Category Performance visualization added.
+- Reconciliation Issues KPI displays 138 findings.
+- Bangalore city filter displays 259 orders and 19 findings.
+- Updated dashboard screenshots included.
+
+### Final Dashboard Evidence
+
+- [Updated City Filter](08_Screenshots/69_Updated_City_Filter.png)
+- [Final Dashboard](08_Screenshots/70_Final_Dashboard.png)
+
 ## Conclusion
 
 The project demonstrates a centralized e-commerce data integration

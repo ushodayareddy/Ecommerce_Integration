@@ -199,15 +199,28 @@ at the displayed precision.
 ### 12.4 Supporting Documents
 
 - [Power BI Dashboard](../06_PowerBI/ShopSphere_Dashboard.pbix)
-- [Dashboard Preview](../08_Screenshots/68_Final_Dashboard.png)
+- [Dashboard Preview](../08_Screenshots/70_Final_Dashboard.png)
 - [Architecture Diagram](ShopSphere_Architecture.png)
 - [Testing Report](../12_Testing/ShopSphere_Testing_Validation_Report.docx)
 
-### 12.5 Final Validation
+### 12.5 Final Dashboard Validation
 
-Initial dashboard integration has been completed.
-Category performance visualization, reconciliation issue
-count and final layout improvements are pending verification.
+The updated Power BI dashboard includes Product Category
+Performance and a Reconciliation Issues KPI.
+
+| Validation Metric                 | Observed Result |
+| --------------------------------- | --------------: |
+| Total Orders                      |           1,987 |
+| Mobile Orders                     |             991 |
+| Total Reconciliation Findings     |             138 |
+| Bangalore Orders                  |             259 |
+| Bangalore Reconciliation Findings |              19 |
+
+The supplied screenshots demonstrate changes in dashboard
+metrics when the city filter is applied.
+
+- [Updated City Filter](../08_Screenshots/69_Updated_City_Filter.png)
+- [Final Dashboard](../08_Screenshots/70_Final_Dashboard.png)
 
 ## 13. Conclusion
 
