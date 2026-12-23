@@ -1,150 +1,116 @@
-# ShopSphere – E-Commerce Data Integration
+# ShopSphere -- E-Commerce Data Integration Platform
 
-## Day 03 – HCL Hackathon
+## Overview
 
-### Project Overview
+ShopSphere integrates e-commerce data from multiple operational sources
+and presents consolidated business insights through SQL analysis and a
+Power BI dashboard.
 
-This project integrates e-commerce data from website and mobile
-applications into a centralized data platform for business analysis,
-order reconciliation and management reporting.
+## Source Data
 
-## Objectives
-
-- Integrate multiple data sources.
-- Identify and resolve data quality issues.
-- Standardize customer and product identifiers.
-- Prevent duplicate records.
-- Implement incremental data processing.
-- Build a centralized MySQL database.
-- Perform business analysis using SQL.
-- Identify payment and delivery discrepancies.
-- Develop a Power BI management dashboard.
+-   Website Orders
+-   Mobile Orders
+-   Customer Master
+-   Product Master
+-   Payment Transactions
+-   Delivery Info
 
 ## Technology Stack
 
-- Python
-- Pandas
-- NumPy
-- OpenPyXL
-- MySQL
-- SQLite
-- Power BI
-- Git and GitHub
+-   Python and Pandas -- data profiling, cleaning, mapping and
+    integration
+-   MySQL -- relational database and SQL analysis
+-   Power BI Desktop -- dashboard and interactive reporting
+-   GitHub -- source control and collaboration
 
-## System Architecture
+## Architecture / Workflow
 
-```mermaid
-flowchart TD
-    A[Website Orders] --> C[Data Profiling]
-    B[Mobile Orders] --> C
-    D[Master and Transaction Data] --> C
-    C --> E[Data Mapping]
-    E --> F[Data Cleaning]
-    F --> G[Unified Dataset]
-    F --> H[Rejected Records]
-    G --> I[MySQL Database]
-    G --> J[Incremental Processing]
-    I --> K[Business Analysis]
-    I --> L[Order Reconciliation]
-    K --> M[Power BI Dashboard]
-    L --> M
-```
+1.  Collect the six source datasets.
+2.  Profile, clean, map and integrate records using Python/Pandas.
+3.  Load processed data into the `ShopSphere_Ecommerce_DB` MySQL
+    database.
+4.  Run SQL business analysis and reconciliation checks.
+5.  Explore results in the Power BI dashboard.
 
-## Execution Instructions
+See `ShopSphere_Architecture_Diagram.png` for the architecture overview.
 
-### 1. Clone the repository
+## Database
 
-    git clone https://github.com/ushodayareddy/Ecommerce_Integration.git
-    cd Ecommerce_Integration
+Database: `ShopSphere_Ecommerce_DB`
 
-### 2. Create a virtual environment
+Logical tables: - `Customers` - `Products` - `Orders` - `Order_Items` -
+`Payments` - `Deliveries`
 
-    python3 -m venv .venv
-    source .venv/bin/activate
+Run the supplied SQL scripts in the order documented by the database
+team. Confirm script filenames and execution order against the
+repository before use.
 
-### 3. Install dependencies
+## Cleaned Data
 
-    pip install -r requirements.txt
+The team reported these cleaned CSV outputs: \| File \| Records reported
+\| \|---\|---:\| \| `cleaned_customers.csv` \| 499 \| \|
+`cleaned_products.csv` \| 100 \| \| `cleaned_orders.csv` \| 1,987 \| \|
+`cleaned_payments.csv` \| 1,939 \| \| `cleaned_deliveries.csv` \| 1,840
+\|
 
-### 4. Execute Python scripts
+## Dashboard
 
-Run the following scripts in sequence from a fresh project copy.
-Skip dataset generation to preserve existing input files.
+Power BI report: `ShopSphere_Dashboard.pbix`
 
-    cd 03_Python_Scripts
-    python 01_generate_datasets.py
-    python 02_data_profiling.py
-    python 03_data_mapping.py
-    python 04_data_cleaning.py
-    python 05_incremental_loading.py
-    python 06_acceptance_testing.py
-    cd ..
+Includes: - Total Orders, Website Orders and Mobile Orders - Total Order
+Value and Successful Payment Receipts - Monthly Order Value Trend -
+Website vs Mobile Sales - Top 10 Products by Sales - Top 10 Customers by
+Order Value - Payment Status and Delivery Status distributions -
+City-wise Order Value
 
-### 5. MySQL Integration
+Slicers: Order Date, Customer City, Product Category, Sales Channel and
+Order Status.
 
-- Start the MySQL server.
-- Execute the database schema SQL script.
-- Configure local database credentials.
-- Execute data_loading.py against a fresh database.
-- Execute business analysis and reconciliation queries.
-- Validate database records and exported reports.
+## KPI Reference Values
 
-## Project Results
+  Metric                               Reference
+  ------------------------------- --------------
+  Total Orders                             1,987
+  Website Orders                             996
+  Mobile Orders                              991
+  Total Order Value                 ₹7,13,88,900
+  Successful Payment Receipts       ₹6,00,80,800
+  MySQL records reported loaded            8,352
 
-| Metric                                 | Result |
-| -------------------------------------- | -----: |
-| Original Orders                        |  2,000 |
-| Duplicate Orders Removed               |      2 |
-| Rejected Orders                        |     11 |
-| Valid Orders                           |  1,987 |
-| Website Orders                         |    996 |
-| Mobile Orders                          |    991 |
-| Customers                              |    499 |
-| Products                               |    100 |
-| MySQL Records                          |  8,352 |
-| Reconciliation Findings                |    138 |
-| Acceptance and Validation Tests Passed |     12 |
+Note: Order Value and Successful Payment Receipts are distinct measures.
+Their difference should be explained using the reconciliation output,
+not assumed to represent unpaid orders.
 
-## Business Analysis
+## Repository Contents
 
-| Metric                      | Amount (INR) |
-| --------------------------- | -----------: |
-| Website Order Value         |   35,959,200 |
-| Mobile Order Value          |   35,429,700 |
-| Total Order Value           |   71,388,900 |
-| Successful Payment Receipts |   60,080,800 |
+The final repository should include the Python scripts, source/cleaned
+datasets as permitted, SQL scripts, reconciliation outputs, Power BI
+report, architecture diagram, documentation and screenshots. Confirm the
+actual folder and filenames in the repository.
 
-## Incremental Loading
+## Team
 
-Incremental processing was demonstrated using SQLite.
-The test processed 65 incoming records and added 50 new orders.
-Repeated execution preserved the final count of 2,037 orders.
+-   Ushodaya Namala -- Team Lead / Python Data Processing
+-   Jyosthna -- Database and SQL
+-   Shreya -- Power BI Dashboard and Documentation
 
-The MySQL database contains the original 1,987 cleaned orders.
+## Validation
 
-## Team Contributions
+See `ShopSphere_Testing_Validation_Report.docx` for KPI and dashboard
+filter validation. Review the reconciliation report and database test
+evidence before final submission.
 
-| Team Member         | Responsibility                                 |
-| ------------------- | ---------------------------------------------- |
-| Ushodaya Namala     | Team Lead, Python ETL, Integration and Testing |
-| Gunda Jyothsna Sree | MySQL, SQL Analysis and Reconciliation         |
-| Shreya              | Power BI Dashboard and Visualization           |
+## Setup Notes
 
-## Project Documentation
+1.  Clone or download this repository.
+2.  Install the Python dependencies listed in the team's requirements
+    file, if provided.
+3.  Configure MySQL using the supplied SQL scripts.
+4.  Load the cleaned datasets using the team's loading script.
+5.  Open `ShopSphere_Dashboard.pbix` in Power BI Desktop and refresh
+    data connections as required.
 
-- [Daily Project Report](11_Documentation/Day03_Project_Report.md)
-- [Reports](07_Reports/)
-- [Execution Screenshots](08_Screenshots/)
-- [Individual Contributions](10_Individual_Contributions/)
-- [Testing Results](12_Testing/)
-
-## Dashboard Status
-
-Power BI dashboard development is currently in progress.
-Final dashboard integration and validation are pending.
-
-## Conclusion
-
-The project demonstrates a centralized e-commerce data integration
-solution supporting data quality management, transactional analysis,
-incremental processing and order reconciliation.
+Update this README with the exact repository URL, folder paths,
+dependency versions, script execution commands and database connection
+configuration before submission. Do not commit passwords, tokens or
+private credentials.
