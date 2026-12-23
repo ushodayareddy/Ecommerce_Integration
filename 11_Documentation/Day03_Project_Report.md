@@ -156,30 +156,64 @@ All 12 reported checks passed on the synthetic dataset.
 | Dynamic SQL warnings            | Fixed queries and parameterized values |
 | Repeated incremental processing | Idempotency checks                     |
 
-## 12. Power BI Dashboard
+## 12. Power BI Management Dashboard
 
-Dashboard development is assigned to Shreya.
+The Power BI dashboard was developed by Shreya to provide
+interactive business intelligence and management reporting.
 
-Planned dashboard components include:
+### 12.1 Dashboard Components
 
-- Total orders and revenue metrics
-- Website versus mobile sales
-- Monthly revenue trends
-- Top-selling products
-- Category performance
-- Payment and delivery summaries
-- Customer purchase analysis
-- Reconciliation findings
-- Interactive filters
+- Total Orders
+- Website and Mobile Orders
+- Total Order Value
+- Successful Payment Receipts
+- Monthly Order Value Trends
+- Website vs Mobile Sales
+- Top 10 Products by Sales
+- Top 10 Customers by Order Value
+- Payment Status Distribution
+- Delivery Status Distribution
+- City-wise Order Value
 
-Dashboard integration and validation are currently in progress.
+### 12.2 Interactive Filters
+
+- Order Date
+- Customer City
+- Product Category
+- Source System
+- Order Status
+
+### 12.3 KPI Validation
+
+| Metric              | SQL Reference | Power BI Display |
+| ------------------- | ------------: | ---------------: |
+| Total Orders        |         1,987 |           1.987K |
+| Website Orders      |           996 |              996 |
+| Mobile Orders       |           991 |              991 |
+| Total Order Value   |   ₹71,388,900 |              71M |
+| Successful Payments |   ₹60,080,800 |              60M |
+
+The dashboard KPI values match the SQL reference values
+at the displayed precision.
+
+### 12.4 Supporting Documents
+
+- [Power BI Dashboard](../06_PowerBI/ShopSphere_Dashboard.pbix)
+- [Dashboard Preview](../08_Screenshots/68_Final_Dashboard.png)
+- [Architecture Diagram](ShopSphere_Architecture.png)
+- [Testing Report](../12_Testing/ShopSphere_Testing_Validation_Report.docx)
+
+### 12.5 Final Validation
+
+Initial dashboard integration has been completed.
+Category performance visualization, reconciliation issue
+count and final layout improvements are pending verification.
 
 ## 13. Conclusion
 
-The project successfully consolidates multiple e-commerce
-data sources into a centralized MySQL database with data
-validation, business analysis, reconciliation reporting and
-incremental processing capabilities.
+The ShopSphere project integrates multiple e-commerce data
+sources into a centralized MySQL database using Python and SQL.
 
-The management dashboard will support interactive business
-reporting following integration.
+The solution supports data profiling, mapping, cleaning,
+incremental processing demonstrations, business intelligence,
+order reconciliation and interactive dashboard reporting.
