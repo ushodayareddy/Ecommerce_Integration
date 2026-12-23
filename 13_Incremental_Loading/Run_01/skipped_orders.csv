@@ -1,0 +1,6 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,order_status,source_system,customer_mapping_status,product_mapping_status,order_amount
+WEB0064,CUST0233,PROD152,2025-02-18,4,18550,Delivered,Website,Matched,Matched,74200
+WEB0065,CUST0219,PROD141,2025-07-11,3,3400,Delivered,Website,Matched,Matched,10200
+WEB0066,CUST0352,PROD161,2025-02-16,1,17750,Returned,Website,Matched,Matched,17750
+WEB0067,CUST0044,PROD112,2025-02-19,4,2400,Cancelled,Website,Matched,Matched,9600
+WEB0068,CUST0379,PROD148,2025-10-12,2,16500,Delivered,Website,Matched,Matched,33000

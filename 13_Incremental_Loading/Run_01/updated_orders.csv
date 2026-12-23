@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,order_status,source_system,customer_mapping_status,product_mapping_status,order_amount
+WEB0054,CUST0330,PROD104,2025-09-03,2,1800,Returned,Website,Matched,Matched,3600
+WEB0055,CUST0206,PROD155,2025-09-09,2,7300,Cancelled,Website,Matched,Matched,14600
+WEB0056,CUST0466,PROD157,2025-02-11,2,3650,Delivered,Website,Matched,Matched,7300
+WEB0057,CUST0312,PROD119,2025-03-06,2,19200,Delivered,Website,Matched,Matched,38400
+WEB0058,CUST0320,PROD182,2025-10-08,6,15300,Cancelled,Website,Matched,Matched,91800
+WEB0059,CUST0167,PROD149,2025-09-29,6,6600,Delivered,Website,Matched,Matched,39600
+WEB0060,CUST0233,PROD165,2025-08-09,6,9400,Delivered,Website,Matched,Matched,56400
+WEB0061,CUST0407,PROD190,2025-12-02,2,18950,Cancelled,Website,Matched,Matched,37900
+WEB0062,CUST0450,PROD199,2025-04-21,6,17950,Delivered,Website,Matched,Matched,107700
+WEB0063,CUST0232,PROD130,2025-06-23,5,11350,Returned,Website,Matched,Matched,56750

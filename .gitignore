@@ -22,3 +22,7 @@ venv/
 ~$*.xlsx
 ~$*.xls
 ~$*.xlsm
+
+# Local incremental test database
+13_Incremental_Loading/*.db
+13_Incremental_Loading/*.db-*
