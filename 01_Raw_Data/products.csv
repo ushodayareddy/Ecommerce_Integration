@@ -1,0 +1,101 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD101,Shirt 1,Fashion,Urban,2500,84
+PROD102,Jacket 2,Fashion,Urban,9100,195
+PROD103,Football 3,Sports,Elite,6950,21
+PROD104,Cricket Bat 4,Sports,Smart,1800,90
+PROD105,Shirt 5,Fashion,Nova,19800,8
+PROD106,Jeans 6,Fashion,Nova,16400,40
+PROD107,Jeans 7,Fashion,Elite,17600,30
+PROD108,Watch 8,Accessories,Elite,18400,66
+PROD109,Fan 9,Home Appliances,Smart,16000,192
+PROD110,Mobile 10,Electronics,Urban,3250,149
+PROD111,Headphones 11,Electronics,Smart,17800,97
+PROD112,Yoga Mat 12,Sports,Prime,2400,152
+PROD113,Shirt 13,Fashion,Urban,18000,154
+PROD114,Laptop 14,Electronics,Urban,14100,110
+PROD115,Mixer 15,Home Appliances,Smart,17050,88
+PROD116,Keyboard 16,Electronics,Elite,3200,111
+PROD117,Cooler 17,Home Appliances,Prime,11600,46
+PROD118,Backpack 18,Accessories,Urban,16250,138
+PROD119,Football 19,Sports,Elite,19200,152
+PROD120,Iron Box 20,Home Appliances,Prime,2700,72
+PROD121,Cricket Bat 21,Sports,Elite,15050,157
+PROD122,Football 22,Sports,Nova,13150,84
+PROD123,Jacket 23,Fashion,Prime,9550,67
+PROD124,Iron Box 24,Home Appliances,Smart,18450,71
+PROD125,Watch 25,Accessories,Smart,5350,22
+PROD126,Jacket 26,Fashion,Elite,14700,195
+PROD127,Jacket 27,Fashion,Elite,11950,5
+PROD128,Headphones 28,Electronics,Prime,10850,178
+PROD129,Shoes 29,Fashion,Smart,9900,122
+PROD130,Backpack 30,Accessories,Urban,11350,191
+PROD131,Wallet 31,Accessories,Urban,18450,117
+PROD132,Iron Box 32,Home Appliances,Urban,6400,31
+PROD133,Shoes 33,Fashion,Nova,19500,138
+PROD134,Jeans 34,Fashion,Prime,19400,124
+PROD135,Iron Box 35,Home Appliances,Nova,5450,76
+PROD136,Shoes 36,Fashion,Prime,8200,4
+PROD137,Watch 37,Accessories,Urban,1650,14
+PROD138,Wallet 38,Accessories,Prime,16800,193
+PROD139,Cricket Bat 39,Sports,Nova,15150,73
+PROD140,Football 40,Sports,Elite,9200,48
+PROD141,Headphones 41,Electronics,Elite,3400,17
+PROD142,Football 42,Sports,Nova,15250,162
+PROD143,Mobile 43,Electronics,Prime,14900,78
+PROD144,Mobile 44,Electronics,Nova,14750,196
+PROD145,Yoga Mat 45,Sports,Smart,16300,58
+PROD146,Wallet 46,Accessories,Elite,11800,77
+PROD147,Wallet 47,Accessories,Urban,15050,159
+PROD148,Laptop 48,Electronics,Prime,16500,55
+PROD149,Mixer 49,Home Appliances,Prime,6600,45
+PROD150,Watch 50,Accessories,Prime,550,105
+PROD151,Yoga Mat 51,Sports,Smart,12500,75
+PROD152,Mobile 52,Electronics,Urban,18550,73
+PROD153,Cricket Bat 53,Sports,Prime,7250,161
+PROD154,Backpack 54,Accessories,Prime,11350,30
+PROD155,Watch 55,Accessories,Prime,7300,37
+PROD156,Laptop 56,Electronics,Prime,8350,153
+PROD157,Wallet 57,Accessories,Elite,3650,120
+PROD158,Cooler 58,Home Appliances,Urban,13300,139
+PROD159,Football 59,Sports,Nova,15800,11
+PROD160,Yoga Mat 60,Sports,Urban,15950,65
+PROD161,Laptop 61,Electronics,Prime,17750,148
+PROD162,Watch 62,Accessories,Urban,15250,11
+PROD163,Jacket 63,Fashion,Smart,17150,114
+PROD164,Fan 64,Home Appliances,Smart,11650,163
+PROD165,Cricket Bat 65,Sports,Elite,9400,105
+PROD166,Iron Box 66,Home Appliances,Nova,4600,85
+PROD167,Yoga Mat 67,Sports,Elite,7850,170
+PROD168,Yoga Mat 68,Sports,Nova,12100,23
+PROD169,Iron Box 69,Home Appliances,Urban,3450,198
+PROD170,Yoga Mat 70,Sports,Nova,17300,139
+PROD171,Football 71,Sports,Nova,5300,133
+PROD172,Cooler 72,Home Appliances,Elite,19950,14
+PROD173,Shoes 73,Fashion,Smart,3850,74
+PROD174,Yoga Mat 74,Sports,Elite,3600,8
+PROD175,Watch 75,Accessories,Prime,8450,142
+PROD176,Keyboard 76,Electronics,Nova,6250,30
+PROD177,Cricket Bat 77,Sports,Prime,13250,184
+PROD178,Iron Box 78,Home Appliances,Elite,12850,121
+PROD179,Jacket 79,Fashion,Smart,4200,99
+PROD180,Jeans 80,Fashion,Nova,7550,198
+PROD181,Football 81,Sports,Smart,7300,1
+PROD182,Iron Box 82,Home Appliances,Smart,15300,169
+PROD183,Cricket Bat 83,Sports,Elite,14250,124
+PROD184,Iron Box 84,Home Appliances,Smart,20000,140
+PROD185,Football 85,Sports,Urban,5300,179
+PROD186,Jacket 86,Fashion,Prime,11000,12
+PROD187,Cooler 87,Home Appliances,Elite,10350,170
+PROD188,Jacket 88,Fashion,Nova,3700,129
+PROD189,Wallet 89,Accessories,Nova,11750,26
+PROD190,Wallet 90,Accessories,Nova,18950,37
+PROD191,Yoga Mat 91,Sports,Prime,2400,121
+PROD192,Iron Box 92,Home Appliances,Smart,18200,102
+PROD193,Headphones 93,Electronics,Smart,10200,82
+PROD194,Yoga Mat 94,Sports,Nova,16300,18
+PROD195,Shoes 95,Fashion,Prime,19600,24
+PROD196,Cricket Bat 96,Sports,Nova,11850,43
+PROD197,Mixer 97,Home Appliances,Nova,8800,15
+PROD198,Iron Box 98,Home Appliances,Urban,11500,38
+PROD199,Jacket 99,Fashion,Smart,17950,47
+PROD200,Jeans 100,Fashion,Nova,16100,98
