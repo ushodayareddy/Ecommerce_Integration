@@ -1,0 +1,13 @@
+Test ID,Test Name,Expected Result,Actual Result,Status
+TC01,Customer Matching,Correct unique matches and no ambiguous merges,5 ambiguous rows identified,PASS
+TC02,Product Mapping,ITEM501 maps to PROD101,ITEM501 maps to PROD101,PASS
+TC03,Duplicate Order Prevention,Zero duplicate orders after cleaning,"Before: 2, After: 0",PASS
+TC04,Payment Amount Mismatch,5000 minus 4500 equals 500,Matching test records: 1,PASS
+TC05,Paid Orders Without Delivery,84 orders,84 orders,PASS
+TC06,Cancelled Orders With Successful Payment,1 orders,1 orders,PASS
+TC07,Incremental Data Loading,"50 inserts, 10 updates, 5 skipped, 2037 final","Inserted: 50, Updated: 10, Skipped: 5, Final: 2037",PASS
+TC08,Customer Reference Integrity,0 invalid customers,0 invalid customers,PASS
+TC09,Product Reference Integrity,0 invalid products,0 invalid products,PASS
+TC10,Quantity and Price Validation,0 invalid records,0 invalid records,PASS
+TC11,Order Amount Calculation,0 incorrect calculations,0 incorrect calculations,PASS
+TC12,Record Count Reconciliation,2000 records accounted for,2000 records accounted for,PASS
